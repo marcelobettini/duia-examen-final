@@ -1,11 +1,11 @@
 import json
 from pathlib import Path
-from config.settings import EMBEDDING_MODEL, DB_NAME, SUPPLIERS_COLLECTION_NAME
+from config.embedding_service import EmbeddingService
+from config.settings import DB_NAME, SUPPLIERS_COLLECTION_NAME
 from config.mongodb import client
-from langchain_huggingface.embeddings import HuggingFaceEmbeddings
 
 # --- Configuración del modelo ---
-model = HuggingFaceEmbeddings(model_name=EMBEDDING_MODEL)
+embedder = EmbeddingService.get_instance()
 
 # --- Normalización consistente ---
 def normalize_text(value: str) -> str:
@@ -53,7 +53,7 @@ def generate_embeddings(data):
             text = build_text_for_embedding(item)
 
             # generar embedding
-            embedding = model.embed_query(text)
+            embedding = embedder.embed_query(text)
 
             # copiar item y agregar embedding
             new_item = item.copy()

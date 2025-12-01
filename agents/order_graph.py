@@ -130,18 +130,20 @@ order_graph = build_order_graph()
 # =========================================================
 # 7) Wrapper externo
 # =========================================================
-
+from agents.final_response_builder import build_final_response
 def run_order_flow(raw_text: str) -> Dict[str, Any]:
     initial_state: OrderFlowState = {"raw_text": raw_text}
     final_state = order_graph.invoke(initial_state)
-    return {
-        "items_validos": final_state.get("items_validos", []),
-        "items_incompletos": final_state.get("items_incompletos", []),
-        "parsed_json_raw": final_state.get("parsed_json_raw"),
-        "normalized_items": final_state.get("normalized_items", []),
-        "search_results": final_state.get("search_results", []),
-        "allocations": final_state.get("allocations", []),
-        "supplier_allocations": final_state.get("supplier_allocations", []),
-        "router_decisions": final_state.get("router_decisions", []),
-    }
+    final_output = build_final_response(final_state)
+    return final_output
+    # return {
+    #     "items_validos": final_state.get("items_validos", []),
+    #     "items_incompletos": final_state.get("items_incompletos", []),
+    #     "parsed_json_raw": final_state.get("parsed_json_raw"),
+    #     "normalized_items": final_state.get("normalized_items", []),
+    #     "search_results": final_state.get("search_results", []),
+    #     "allocations": final_state.get("allocations", []),
+    #     "supplier_allocations": final_state.get("supplier_allocations", []),
+    #     "router_decisions": final_state.get("router_decisions", []),
+    # }
 

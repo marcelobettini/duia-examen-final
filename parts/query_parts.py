@@ -1,15 +1,15 @@
 #embedding search:
-from langchain_huggingface.embeddings import HuggingFaceEmbeddings
+from config.embedding_service import EmbeddingService
 from config.settings import EMBEDDING_MODEL
 from config.mongodb import client
 import numpy as np
 # Instanciamos el modelo
-embed_model = HuggingFaceEmbeddings(model_name=EMBEDDING_MODEL)
+embedder = EmbeddingService.get_instance()
 
 # Generamos embedding
 
 def get_parts(user_input: str, top_k: int = 3):
-    query_embedding = embed_model.embed_query(user_input)
+    query_embedding = embedder.embed_query(user_input)
     query_embedding = np.array(query_embedding, dtype=np.float32)
     
     db = client["spare_parts_db"]

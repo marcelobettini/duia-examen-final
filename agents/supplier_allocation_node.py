@@ -1,15 +1,13 @@
 from typing import List, Dict, Any
-from langchain_huggingface.embeddings import HuggingFaceEmbeddings
 from agents.suppliers.supplier_search import search_suppliers_for_item
-from config.settings import EMBEDDING_MODEL
-
-embedder = HuggingFaceEmbeddings(model_name=EMBEDDING_MODEL)
+from config.embedding_service import EmbeddingService
 
 
 def supplier_allocation_node(state: Dict[str, Any]) -> Dict[str, Any]:
     """
     Nodo que asigna proveedores para ítems con stock faltante.
     """
+    embedder = EmbeddingService.get_instance()
 
     search_results = state.get("search_results", []) or []
     supplier_allocations: List[Dict[str, Any]] = []

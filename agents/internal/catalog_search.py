@@ -1,14 +1,14 @@
 from typing import TypedDict, List, Dict, Any
 import numpy as np
 
+from config.embedding_service import EmbeddingService
 from config.mongodb import client
 from config.settings import DB_NAME, PARTS_COLLECTION_NAME, EMBEDDING_MODEL
-from langchain_huggingface.embeddings import HuggingFaceEmbeddings
 from agents.normalization import NormalizedItem
 from agents.rerank import re_rank_candidates
 
 # Modelo de embeddings (mismo que usaste para poblar la DB)
-emb_model = HuggingFaceEmbeddings(model_name=EMBEDDING_MODEL)
+embedder = EmbeddingService.get_instance()
 
 db = client[DB_NAME]
 collection = db[PARTS_COLLECTION_NAME]
@@ -59,7 +59,7 @@ def search_for_normalized_item(
         return {"item": item, "candidates": []}
 
     # 1) Embedding del query
-    query_embedding = emb_model.embed_query(semantic_query)
+    query_embedding = embedder.embed_query(semantic_query)
 
     # 2) Filtro estructural mínimo por marca y modelo de vehículo
     filters: Dict[str, Any] = {
