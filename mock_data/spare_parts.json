@@ -1,0 +1,1002 @@
+[
+    {
+        "part_name": "Bobina de encendido",
+        "category": "Encendido",
+        "brand": "bosch",
+        "vehicle_make": "ford",
+        "vehicle_model": "focus",
+        "year_range": "2020-2024",
+        "price": 84860,
+        "stock": 31
+    },
+    {
+        "part_name": "Bobina de encendido",
+        "category": "Encendido",
+        "brand": "Valeo",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2000-2005",
+        "price": 96642,
+        "stock": 27
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "Valeo",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2013-2020",
+        "price": 112984,
+        "stock": 72
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Dayco",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Corsa",
+        "year_range": "2006-2012",
+        "price": 35600,
+        "stock": 43
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Dayco",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2000-2005",
+        "price": 54109,
+        "stock": 61
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "bosch",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2000-2005",
+        "price": 151204,
+        "stock": 63
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Dayco",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2013-2020",
+        "price": 36450,
+        "stock": 46
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Gates",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2000-2005",
+        "price": 211643,
+        "stock": 25
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "bosch",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2013-2020",
+        "price": 244672,
+        "stock": 59
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Gates",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2006-2012",
+        "price": 160947,
+        "stock": 80
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Dayco",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2013-2020",
+        "price": 192156,
+        "stock": 13
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "bosch",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2006-2012",
+        "price": 87484,
+        "stock": 55
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Brembo",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2020-2024",
+        "price": 190180,
+        "stock": 26
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Ferodo",
+        "vehicle_make": "ford",
+        "vehicle_model": "focus",
+        "year_range": "2006-2012",
+        "price": 110840,
+        "stock": 59
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "Monroe",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2013-2020",
+        "price": 120962,
+        "stock": 66
+    },
+    {
+        "part_name": "Filtro de aire",
+        "category": "Filtro",
+        "brand": "mahle",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2006-2012",
+        "price": 83679,
+        "stock": 65
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "bosch",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2013-2020",
+        "price": 50344,
+        "stock": 7
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "Monroe",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2013-2020",
+        "price": 150231,
+        "stock": 58
+    },
+    {
+        "part_name": "Filtro de aire",
+        "category": "Filtro",
+        "brand": "mann",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2013-2020",
+        "price": 186691,
+        "stock": 49
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Termal",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2006-2012",
+        "price": 28781,
+        "stock": 75
+    },
+    {
+        "part_name": "Filtro de aire",
+        "category": "Filtro",
+        "brand": "bosch",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2013-2020",
+        "price": 31601,
+        "stock": 40
+    },
+    {
+        "part_name": "Bobina de encendido",
+        "category": "Encendido",
+        "brand": "Valeo",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2020-2024",
+        "price": 229403,
+        "stock": 27
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "KYB",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2020-2024",
+        "price": 30172,
+        "stock": 23
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "Valeo",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2013-2020",
+        "price": 230217,
+        "stock": 78
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "KYB",
+        "vehicle_make": "ford",
+        "vehicle_model": "focus",
+        "year_range": "2013-2020",
+        "price": 245555,
+        "stock": 36
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Dayco",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2013-2020",
+        "price": 63787,
+        "stock": 60
+    },
+    {
+        "part_name": "Filtro de aire",
+        "category": "Filtro",
+        "brand": "bosch",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2020-2024",
+        "price": 199169,
+        "stock": 26
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Brembo",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2006-2012",
+        "price": 115248,
+        "stock": 25
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "bosch",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2006-2012",
+        "price": 97029,
+        "stock": 32
+    },
+    {
+        "part_name": "Bobina de encendido",
+        "category": "Encendido",
+        "brand": "Valeo",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2006-2012",
+        "price": 115078,
+        "stock": 5
+    },
+    {
+        "part_name": "Filtro de aire",
+        "category": "Filtro",
+        "brand": "mann",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2020-2024",
+        "price": 190377,
+        "stock": 38
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Termal",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2013-2020",
+        "price": 228455,
+        "stock": 41
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "bosch",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2006-2012",
+        "price": 155607,
+        "stock": 11
+    },
+    {
+        "part_name": "Bobina de encendido",
+        "category": "Encendido",
+        "brand": "Valeo",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2006-2012",
+        "price": 219546,
+        "stock": 50
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "mahle",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2020-2024",
+        "price": 204879,
+        "stock": 52
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "Denso",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2006-2012",
+        "price": 8888,
+        "stock": 50
+    },
+    {
+        "part_name": "Filtro de aire",
+        "category": "Filtro",
+        "brand": "bosch",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2013-2020",
+        "price": 144667,
+        "stock": 63
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Termal",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Corsa",
+        "year_range": "2006-2012",
+        "price": 229013,
+        "stock": 75
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "Valeo",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2013-2020",
+        "price": 38760,
+        "stock": 12
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "NGK",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2000-2005",
+        "price": 82402,
+        "stock": 58
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Visteon",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2013-2020",
+        "price": 54806,
+        "stock": 36
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "bosch",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2006-2012",
+        "price": 93783,
+        "stock": 33
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "Valeo",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2006-2012",
+        "price": 197757,
+        "stock": 13
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Termal",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2020-2024",
+        "price": 234596,
+        "stock": 76
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "Sachs",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2020-2024",
+        "price": 28865,
+        "stock": 55
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "KYB",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2000-2005",
+        "price": 57431,
+        "stock": 77
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "mahle",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2020-2024",
+        "price": 114378,
+        "stock": 45
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "Sachs",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2013-2020",
+        "price": 22344,
+        "stock": 58
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "Denso",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Corolla",
+        "year_range": "2000-2005",
+        "price": 82692,
+        "stock": 66
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "bosch",
+        "vehicle_make": "ford",
+        "vehicle_model": "focus",
+        "year_range": "2006-2012",
+        "price": 175832,
+        "stock": 77
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "Denso",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2000-2005",
+        "price": 88929,
+        "stock": 32
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "bosch",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2013-2020",
+        "price": 144197,
+        "stock": 71
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Visteon",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2020-2024",
+        "price": 211149,
+        "stock": 24
+    },
+    {
+        "part_name": "Batería 12V",
+        "category": "Bateria",
+        "brand": "Hella",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2020-2024",
+        "price": 169489,
+        "stock": 45
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Visteon",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2013-2020",
+        "price": 240533,
+        "stock": 5
+    },
+    {
+        "part_name": "Batería 12V",
+        "category": "Bateria",
+        "brand": "Moura",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2000-2005",
+        "price": 202628,
+        "stock": 52
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "bosch",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2000-2005",
+        "price": 196078,
+        "stock": 27
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Gates",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2020-2024",
+        "price": 87447,
+        "stock": 33
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Dayco",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2006-2012",
+        "price": 196931,
+        "stock": 80
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Brembo",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2006-2012",
+        "price": 123694,
+        "stock": 78
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "Denso",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2000-2005",
+        "price": 50510,
+        "stock": 42
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Ferodo",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Corsa",
+        "year_range": "2020-2024",
+        "price": 199914,
+        "stock": 32
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Ferodo",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2006-2012",
+        "price": 56307,
+        "stock": 13
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Gates",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2000-2005",
+        "price": 178543,
+        "stock": 75
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Gates",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2013-2020",
+        "price": 40744,
+        "stock": 54
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Dayco",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Corolla",
+        "year_range": "2000-2005",
+        "price": 66663,
+        "stock": 32
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "mahle",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Corsa",
+        "year_range": "2020-2024",
+        "price": 190736,
+        "stock": 60
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "bosch",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2000-2005",
+        "price": 85892,
+        "stock": 41
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "bosch",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2000-2005",
+        "price": 49528,
+        "stock": 52
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Visteon",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2020-2024",
+        "price": 214743,
+        "stock": 14
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "Monroe",
+        "vehicle_make": "ford",
+        "vehicle_model": "focus",
+        "year_range": "2013-2020",
+        "price": 75030,
+        "stock": 49
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "mann",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2006-2012",
+        "price": 85847,
+        "stock": 21
+    },
+    {
+        "part_name": "Batería 12V",
+        "category": "Bateria",
+        "brand": "Willard",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2006-2012",
+        "price": 235045,
+        "stock": 42
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "TRW",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2020-2024",
+        "price": 243837,
+        "stock": 52
+    },
+    {
+        "part_name": "Filtro de aceite",
+        "category": "Filtro",
+        "brand": "mann",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2006-2012",
+        "price": 145685,
+        "stock": 16
+    },
+    {
+        "part_name": "Filtro de aire",
+        "category": "Filtro",
+        "brand": "mann",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Cruze",
+        "year_range": "2013-2020",
+        "price": 136976,
+        "stock": 39
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "bosch",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Corolla",
+        "year_range": "2013-2020",
+        "price": 69609,
+        "stock": 12
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "NGK",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2020-2024",
+        "price": 241132,
+        "stock": 43
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Ferodo",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2006-2012",
+        "price": 215404,
+        "stock": 17
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "Sachs",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Corolla",
+        "year_range": "2000-2005",
+        "price": 91018,
+        "stock": 42
+    },
+    {
+        "part_name": "Batería 12V",
+        "category": "Bateria",
+        "brand": "Willard",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2000-2005",
+        "price": 153393,
+        "stock": 14
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Termal",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2000-2005",
+        "price": 197586,
+        "stock": 33
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Dayco",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2006-2012",
+        "price": 153483,
+        "stock": 50
+    },
+    {
+        "part_name": "Bobina de encendido",
+        "category": "Encendido",
+        "brand": "bosch",
+        "vehicle_make": "toyota",
+        "vehicle_model": "etios",
+        "year_range": "2020-2024",
+        "price": 181471,
+        "stock": 51
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "Valeo",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2000-2005",
+        "price": 80020,
+        "stock": 57
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "bosch",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2020-2024",
+        "price": 37754,
+        "stock": 48
+    },
+    {
+        "part_name": "Amortiguador delantero",
+        "category": "Suspension",
+        "brand": "KYB",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2013-2020",
+        "price": 17244,
+        "stock": 69
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "TRW",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Corolla",
+        "year_range": "2006-2012",
+        "price": 57096,
+        "stock": 37
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "Valeo",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2000-2005",
+        "price": 194220,
+        "stock": 19
+    },
+    {
+        "part_name": "Bobina de encendido",
+        "category": "Encendido",
+        "brand": "bosch",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2000-2005",
+        "price": 28535,
+        "stock": 44
+    },
+    {
+        "part_name": "Correa de distribución",
+        "category": "Motor",
+        "brand": "Gates",
+        "vehicle_make": "renault",
+        "vehicle_model": "clio",
+        "year_range": "2006-2012",
+        "price": 223214,
+        "stock": 28
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Termal",
+        "vehicle_make": "fiat",
+        "vehicle_model": "uno",
+        "year_range": "2013-2020",
+        "price": 18461,
+        "stock": 17
+    },
+    {
+        "part_name": "Filtro de aire",
+        "category": "Filtro",
+        "brand": "mahle",
+        "vehicle_make": "ford",
+        "vehicle_model": "focus",
+        "year_range": "2020-2024",
+        "price": 146988,
+        "stock": 28
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Ferodo",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2000-2005",
+        "price": 147481,
+        "stock": 79
+    },
+    {
+        "part_name": "Alternador",
+        "category": "Electricidad",
+        "brand": "bosch",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Corolla",
+        "year_range": "2006-2012",
+        "price": 178450,
+        "stock": 60
+    },
+    {
+        "part_name": "Batería 12V",
+        "category": "Bateria",
+        "brand": "Hella",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2006-2012",
+        "price": 21063,
+        "stock": 36
+    },
+    {
+        "part_name": "Radiador",
+        "category": "Refrigeracion",
+        "brand": "Termal",
+        "vehicle_make": "ford",
+        "vehicle_model": "focus",
+        "year_range": "2013-2020",
+        "price": 165402,
+        "stock": 61
+    },
+    {
+        "part_name": "Batería 12V",
+        "category": "Bateria",
+        "brand": "Hella",
+        "vehicle_make": "ford",
+        "vehicle_model": "Fiesta",
+        "year_range": "2013-2020",
+        "price": 176204,
+        "stock": 49
+    },
+    {
+        "part_name": "Bujía",
+        "category": "Encendido",
+        "brand": "Denso",
+        "vehicle_make": "Volkswagen",
+        "vehicle_model": "Gol",
+        "year_range": "2020-2024",
+        "price": 207406,
+        "stock": 41
+    },
+    {
+        "part_name": "Pastillas de freno",
+        "category": "Frenos",
+        "brand": "Ferodo",
+        "vehicle_make": "toyota",
+        "vehicle_model": "Hilux",
+        "year_range": "2000-2005",
+        "price": 56204,
+        "stock": 52
+    }
+]

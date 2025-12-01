@@ -1,0 +1,2146 @@
+[
+    {
+        "supplier_id": "SUP-001",
+        "name": "Toyota Motors SA",
+        "contact_email": "ventas@repuestosToyota.com",
+        "priority": 1,
+        "catalog": [
+            {
+                "supplier_part_id": "SUP-001-0001",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 112984
+            },
+            {
+                "supplier_part_id": "SUP-001-0002",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 230217
+            },
+            {
+                "supplier_part_id": "SUP-001-0003",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2020-2024",
+                "price": 199169
+            },
+            {
+                "supplier_part_id": "SUP-001-0004",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2006-2012",
+                "price": 115078
+            },
+            {
+                "supplier_part_id": "SUP-001-0005",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 228455
+            },
+            {
+                "supplier_part_id": "SUP-001-0006",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2006-2012",
+                "price": 155607
+            },
+            {
+                "supplier_part_id": "SUP-001-0007",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 144667
+            },
+            {
+                "supplier_part_id": "SUP-001-0008",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 38760
+            },
+            {
+                "supplier_part_id": "SUP-001-0009",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 54806
+            },
+            {
+                "supplier_part_id": "SUP-001-0010",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2020-2024",
+                "price": 234596
+            },
+            {
+                "supplier_part_id": "SUP-001-0011",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "kyb",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2000-2005",
+                "price": 57431
+            },
+            {
+                "supplier_part_id": "SUP-001-0012",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "denso",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2000-2005",
+                "price": 82692
+            },
+            {
+                "supplier_part_id": "SUP-001-0013",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 240533
+            },
+            {
+                "supplier_part_id": "SUP-001-0014",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "gates",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2020-2024",
+                "price": 87447
+            },
+            {
+                "supplier_part_id": "SUP-001-0015",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "brembo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2006-2012",
+                "price": 123694
+            },
+            {
+                "supplier_part_id": "SUP-001-0016",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "gates",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2000-2005",
+                "price": 178543
+            },
+            {
+                "supplier_part_id": "SUP-001-0017",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2000-2005",
+                "price": 66663
+            },
+            {
+                "supplier_part_id": "SUP-001-0018",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2013-2020",
+                "price": 69609
+            },
+            {
+                "supplier_part_id": "SUP-001-0019",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "sachs",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2000-2005",
+                "price": 91018
+            },
+            {
+                "supplier_part_id": "SUP-001-0020",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2000-2005",
+                "price": 197586
+            },
+            {
+                "supplier_part_id": "SUP-001-0021",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2020-2024",
+                "price": 181471
+            },
+            {
+                "supplier_part_id": "SUP-001-0022",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "trw",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2006-2012",
+                "price": 57096
+            },
+            {
+                "supplier_part_id": "SUP-001-0023",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2000-2005",
+                "price": 28535
+            },
+            {
+                "supplier_part_id": "SUP-001-0024",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2006-2012",
+                "price": 215404
+            },
+            {
+                "supplier_part_id": "SUP-001-0025",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2006-2012",
+                "price": 178450
+            },
+            {
+                "supplier_part_id": "SUP-001-0026",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2000-2005",
+                "price": 56204
+            },
+            {
+                "supplier_part_id": "SUP-001-0027",
+                "part_name": "filtro de habitaculo",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2020-2024",
+                "price": 21500
+            },
+            {
+                "supplier_part_id": "SUP-001-0028",
+                "part_name": "rotula suspension",
+                "category": "suspension",
+                "brand": "trw",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2018-2023",
+                "price": 45600
+            }
+        ]
+    },
+    {
+        "supplier_id": "SUP-002",
+        "name": "Electricidad Moreno SRL",
+        "contact_email": "pedidos_moreno.electrico@gmail.com",
+        "priority": 2,
+        "catalog": [
+            {
+                "supplier_part_id": "SUP-002-0001",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 112984
+            },
+            {
+                "supplier_part_id": "SUP-002-0002",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 151204
+            },
+            {
+                "supplier_part_id": "SUP-002-0003",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 230217
+            },
+            {
+                "supplier_part_id": "SUP-002-0004",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2006-2012",
+                "price": 155607
+            },
+            {
+                "supplier_part_id": "SUP-002-0005",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 38760
+            },
+            {
+                "supplier_part_id": "SUP-002-0006",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2006-2012",
+                "price": 93783
+            },
+            {
+                "supplier_part_id": "SUP-002-0007",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2006-2012",
+                "price": 197757
+            },
+            {
+                "supplier_part_id": "SUP-002-0008",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 144197
+            },
+            {
+                "supplier_part_id": "SUP-002-0009",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2000-2005",
+                "price": 85892
+            },
+            {
+                "supplier_part_id": "SUP-002-0010",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2000-2005",
+                "price": 49528
+            },
+            {
+                "supplier_part_id": "SUP-002-0011",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2013-2020",
+                "price": 69609
+            },
+            {
+                "supplier_part_id": "SUP-002-0012",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2000-2005",
+                "price": 80020
+            },
+            {
+                "supplier_part_id": "SUP-002-0013",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 194220
+            },
+            {
+                "supplier_part_id": "SUP-002-0014",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2006-2012",
+                "price": 178450
+            },
+            {
+                "supplier_part_id": "SUP-002-0015",
+                "part_name": "regulador voltaje",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "taos",
+                "year_range": "2021-2024",
+                "price": 42900
+            },
+            {
+                "supplier_part_id": "SUP-002-0016",
+                "part_name": "sensor parqueo",
+                "category": "electricidad",
+                "brand": "hella",
+                "vehicle_make": "ford",
+                "vehicle_model": "territory",
+                "year_range": "2022-2024",
+                "price": 78500
+            }
+        ]
+    },
+    {
+        "supplier_id": "SUP-003",
+        "name": "Spark Multimarcas",
+        "contact_email": "ventas_interior@spark.com.ar",
+        "priority": 3,
+        "catalog": [
+            {
+                "supplier_part_id": "SUP-003-0001",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2020-2024",
+                "price": 84860
+            },
+            {
+                "supplier_part_id": "SUP-003-0002",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "valeo",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2000-2005",
+                "price": 96642
+            },
+            {
+                "supplier_part_id": "SUP-003-0003",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 112984
+            },
+            {
+                "supplier_part_id": "SUP-003-0004",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 151204
+            },
+            {
+                "supplier_part_id": "SUP-003-0005",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 244672
+            },
+            {
+                "supplier_part_id": "SUP-003-0006",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "valeo",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2020-2024",
+                "price": 229403
+            },
+            {
+                "supplier_part_id": "SUP-003-0007",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 230217
+            },
+            {
+                "supplier_part_id": "SUP-003-0008",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2006-2012",
+                "price": 115078
+            },
+            {
+                "supplier_part_id": "SUP-003-0009",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2006-2012",
+                "price": 155607
+            },
+            {
+                "supplier_part_id": "SUP-003-0010",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "valeo",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2006-2012",
+                "price": 219546
+            },
+            {
+                "supplier_part_id": "SUP-003-0011",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "denso",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2006-2012",
+                "price": 8888
+            },
+            {
+                "supplier_part_id": "SUP-003-0012",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 38760
+            },
+            {
+                "supplier_part_id": "SUP-003-0013",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "ngk",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2000-2005",
+                "price": 82402
+            },
+            {
+                "supplier_part_id": "SUP-003-0014",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2006-2012",
+                "price": 93783
+            },
+            {
+                "supplier_part_id": "SUP-003-0015",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2006-2012",
+                "price": 197757
+            },
+            {
+                "supplier_part_id": "SUP-003-0016",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 144197
+            },
+            {
+                "supplier_part_id": "SUP-003-0017",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "denso",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2000-2005",
+                "price": 82692
+            },
+            {
+                "supplier_part_id": "SUP-003-0018",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "denso",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 88929
+            },
+            {
+                "supplier_part_id": "SUP-003-0019",
+                "part_name": "bateria 12v",
+                "category": "bateria",
+                "brand": "hella",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2020-2024",
+                "price": 169489
+            },
+            {
+                "supplier_part_id": "SUP-003-0020",
+                "part_name": "bateria 12v",
+                "category": "bateria",
+                "brand": "moura",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2000-2005",
+                "price": 202628
+            },
+            {
+                "supplier_part_id": "SUP-003-0021",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2000-2005",
+                "price": 85892
+            },
+            {
+                "supplier_part_id": "SUP-003-0022",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2000-2005",
+                "price": 49528
+            },
+            {
+                "supplier_part_id": "SUP-003-0023",
+                "part_name": "bateria 12v",
+                "category": "bateria",
+                "brand": "willard",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2006-2012",
+                "price": 235045
+            },
+            {
+                "supplier_part_id": "SUP-003-0024",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2013-2020",
+                "price": 69609
+            },
+            {
+                "supplier_part_id": "SUP-003-0025",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "ngk",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2020-2024",
+                "price": 241132
+            },
+            {
+                "supplier_part_id": "SUP-003-0026",
+                "part_name": "bateria 12v",
+                "category": "bateria",
+                "brand": "willard",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2000-2005",
+                "price": 153393
+            },
+            {
+                "supplier_part_id": "SUP-003-0027",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2020-2024",
+                "price": 181471
+            },
+            {
+                "supplier_part_id": "SUP-003-0028",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2000-2005",
+                "price": 80020
+            },
+            {
+                "supplier_part_id": "SUP-003-0029",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2020-2024",
+                "price": 37754
+            },
+            {
+                "supplier_part_id": "SUP-003-0030",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2000-2005",
+                "price": 28535
+            },
+            {
+                "supplier_part_id": "SUP-003-0031",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "denso",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2000-2005",
+                "price": 50510
+            },
+            {
+                "supplier_part_id": "SUP-003-0032",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "valeo",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 194220
+            },
+            {
+                "supplier_part_id": "SUP-003-0033",
+                "part_name": "alternador",
+                "category": "electricidad",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2006-2012",
+                "price": 178450
+            },
+            {
+                "supplier_part_id": "SUP-003-0034",
+                "part_name": "bateria 12v",
+                "category": "bateria",
+                "brand": "hella",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2006-2012",
+                "price": 21063
+            },
+            {
+                "supplier_part_id": "SUP-003-0035",
+                "part_name": "bateria 12v",
+                "category": "bateria",
+                "brand": "hella",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 176204
+            },
+            {
+                "supplier_part_id": "SUP-003-0036",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "denso",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2020-2024",
+                "price": 207406
+            },
+            {
+                "supplier_part_id": "SUP-003-0037",
+                "part_name": "sensor oxigeno",
+                "category": "encendido",
+                "brand": "ngk",
+                "vehicle_make": "renault",
+                "vehicle_model": "captur",
+                "year_range": "2019-2023",
+                "price": 89400
+            },
+            {
+                "supplier_part_id": "SUP-003-0038",
+                "part_name": "modulo encendido",
+                "category": "encendido",
+                "brand": "valeo",
+                "vehicle_make": "fiat",
+                "vehicle_model": "cronos",
+                "year_range": "2020-2024",
+                "price": 112300
+            },
+            {
+                "supplier_part_id": "SUP-003-0039",
+                "part_name": "bateria litio",
+                "category": "bateria",
+                "brand": "varta",
+                "vehicle_make": "bmw",
+                "vehicle_model": "serie3",
+                "year_range": "2020-2024",
+                "price": 324800
+            },
+            {
+                "supplier_part_id": "SUP-003-0040",
+                "part_name": "cargador bateria",
+                "category": "bateria",
+                "brand": "bosch",
+                "vehicle_make": "mercedes-benz",
+                "vehicle_model": "clasea",
+                "year_range": "2021-2024",
+                "price": 89200
+            }
+        ]
+    },
+    {
+        "supplier_id": "SUP-004",
+        "name": "Todo Motores La Plata",
+        "contact_email": "pedidos@todomotoreslp.com.ar",
+        "priority": 3,
+        "catalog": [
+            {
+                "supplier_part_id": "SUP-004-0001",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "corsa",
+                "year_range": "2006-2012",
+                "price": 35600
+            },
+            {
+                "supplier_part_id": "SUP-004-0002",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2000-2005",
+                "price": 54109
+            },
+            {
+                "supplier_part_id": "SUP-004-0003",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 36450
+            },
+            {
+                "supplier_part_id": "SUP-004-0004",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "gates",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2000-2005",
+                "price": 211643
+            },
+            {
+                "supplier_part_id": "SUP-004-0005",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "gates",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2006-2012",
+                "price": 160947
+            },
+            {
+                "supplier_part_id": "SUP-004-0006",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2013-2020",
+                "price": 192156
+            },
+            {
+                "supplier_part_id": "SUP-004-0007",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2006-2012",
+                "price": 87484
+            },
+            {
+                "supplier_part_id": "SUP-004-0008",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2006-2012",
+                "price": 83679
+            },
+            {
+                "supplier_part_id": "SUP-004-0009",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 50344
+            },
+            {
+                "supplier_part_id": "SUP-004-0010",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2013-2020",
+                "price": 186691
+            },
+            {
+                "supplier_part_id": "SUP-004-0011",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2006-2012",
+                "price": 28781
+            },
+            {
+                "supplier_part_id": "SUP-004-0012",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2013-2020",
+                "price": 31601
+            },
+            {
+                "supplier_part_id": "SUP-004-0013",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2013-2020",
+                "price": 63787
+            },
+            {
+                "supplier_part_id": "SUP-004-0014",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2006-2012",
+                "price": 97029
+            },
+            {
+                "supplier_part_id": "SUP-004-0015",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2020-2024",
+                "price": 190377
+            },
+            {
+                "supplier_part_id": "SUP-004-0016",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 228455
+            },
+            {
+                "supplier_part_id": "SUP-004-0017",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2020-2024",
+                "price": 204879
+            },
+            {
+                "supplier_part_id": "SUP-004-0018",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 144667
+            },
+            {
+                "supplier_part_id": "SUP-004-0019",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "corsa",
+                "year_range": "2006-2012",
+                "price": 229013
+            },
+            {
+                "supplier_part_id": "SUP-004-0020",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 54806
+            },
+            {
+                "supplier_part_id": "SUP-004-0021",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2020-2024",
+                "price": 234596
+            },
+            {
+                "supplier_part_id": "SUP-004-0022",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2020-2024",
+                "price": 114378
+            },
+            {
+                "supplier_part_id": "SUP-004-0023",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2006-2012",
+                "price": 175832
+            },
+            {
+                "supplier_part_id": "SUP-004-0024",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2020-2024",
+                "price": 211149
+            },
+            {
+                "supplier_part_id": "SUP-004-0025",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 240533
+            },
+            {
+                "supplier_part_id": "SUP-004-0026",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2000-2005",
+                "price": 196078
+            },
+            {
+                "supplier_part_id": "SUP-004-0027",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "gates",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2020-2024",
+                "price": 87447
+            },
+            {
+                "supplier_part_id": "SUP-004-0028",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2006-2012",
+                "price": 196931
+            },
+            {
+                "supplier_part_id": "SUP-004-0029",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "gates",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2000-2005",
+                "price": 178543
+            },
+            {
+                "supplier_part_id": "SUP-004-0030",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "gates",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2013-2020",
+                "price": 40744
+            },
+            {
+                "supplier_part_id": "SUP-004-0031",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2000-2005",
+                "price": 66663
+            },
+            {
+                "supplier_part_id": "SUP-004-0032",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "corsa",
+                "year_range": "2020-2024",
+                "price": 190736
+            },
+            {
+                "supplier_part_id": "SUP-004-0033",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2020-2024",
+                "price": 214743
+            },
+            {
+                "supplier_part_id": "SUP-004-0034",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2006-2012",
+                "price": 85847
+            },
+            {
+                "supplier_part_id": "SUP-004-0035",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2006-2012",
+                "price": 145685
+            },
+            {
+                "supplier_part_id": "SUP-004-0036",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2013-2020",
+                "price": 136976
+            },
+            {
+                "supplier_part_id": "SUP-004-0037",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2000-2005",
+                "price": 197586
+            },
+            {
+                "supplier_part_id": "SUP-004-0038",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2006-2012",
+                "price": 153483
+            },
+            {
+                "supplier_part_id": "SUP-004-0039",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "gates",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2006-2012",
+                "price": 223214
+            },
+            {
+                "supplier_part_id": "SUP-004-0040",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2013-2020",
+                "price": 18461
+            },
+            {
+                "supplier_part_id": "SUP-004-0041",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2020-2024",
+                "price": 146988
+            },
+            {
+                "supplier_part_id": "SUP-004-0042",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2013-2020",
+                "price": 165402
+            },
+            {
+                "supplier_part_id": "SUP-004-0043",
+                "part_name": "inyector diesel",
+                "category": "motor",
+                "brand": "delphi",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "s10",
+                "year_range": "2016-2022",
+                "price": 287500
+            },
+            {
+                "supplier_part_id": "SUP-004-0044",
+                "part_name": "sensor cigueñal",
+                "category": "motor",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "ranger",
+                "year_range": "2015-2020",
+                "price": 65400
+            }
+        ]
+    },
+    {
+        "supplier_id": "SUP-005",
+        "name": "El Galleguito Radiadores",
+        "contact_email": "comercial@radiadores_galleguito.com.ar",
+        "priority": 1,
+        "catalog": [
+            {
+                "supplier_part_id": "SUP-005-0001",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2006-2012",
+                "price": 28781
+            },
+            {
+                "supplier_part_id": "SUP-005-0002",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 228455
+            },
+            {
+                "supplier_part_id": "SUP-005-0003",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "corsa",
+                "year_range": "2006-2012",
+                "price": 229013
+            },
+            {
+                "supplier_part_id": "SUP-005-0004",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 54806
+            },
+            {
+                "supplier_part_id": "SUP-005-0005",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2020-2024",
+                "price": 234596
+            },
+            {
+                "supplier_part_id": "SUP-005-0006",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2020-2024",
+                "price": 211149
+            },
+            {
+                "supplier_part_id": "SUP-005-0007",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2013-2020",
+                "price": 240533
+            },
+            {
+                "supplier_part_id": "SUP-005-0008",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "visteon",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2020-2024",
+                "price": 214743
+            },
+            {
+                "supplier_part_id": "SUP-005-0009",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2000-2005",
+                "price": 197586
+            },
+            {
+                "supplier_part_id": "SUP-005-0010",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2013-2020",
+                "price": 18461
+            },
+            {
+                "supplier_part_id": "SUP-005-0011",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2013-2020",
+                "price": 165402
+            },
+            {
+                "supplier_part_id": "SUP-005-0012",
+                "part_name": "ventilador radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "peugeot",
+                "vehicle_model": "208",
+                "year_range": "2018-2023",
+                "price": 67800
+            },
+            {
+                "supplier_part_id": "SUP-005-0013",
+                "part_name": "bomba agua",
+                "category": "refrigeracion",
+                "brand": "gates",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "onix",
+                "year_range": "2017-2022",
+                "price": 54300
+            }
+        ]
+    },
+    {
+        "supplier_id": "SUP-006",
+        "name": "La casa del filtro MDQ",
+        "contact_email": "pedidos@casadelfiltromdq.com.ar",
+        "priority": 2,
+        "catalog": [
+            {
+                "supplier_part_id": "SUP-006-0001",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2006-2012",
+                "price": 87484
+            },
+            {
+                "supplier_part_id": "SUP-006-0002",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2006-2012",
+                "price": 83679
+            },
+            {
+                "supplier_part_id": "SUP-006-0003",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 50344
+            },
+            {
+                "supplier_part_id": "SUP-006-0004",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "gol",
+                "year_range": "2013-2020",
+                "price": 186691
+            },
+            {
+                "supplier_part_id": "SUP-006-0005",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2013-2020",
+                "price": 31601
+            },
+            {
+                "supplier_part_id": "SUP-006-0006",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2006-2012",
+                "price": 97029
+            },
+            {
+                "supplier_part_id": "SUP-006-0007",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2020-2024",
+                "price": 190377
+            },
+            {
+                "supplier_part_id": "SUP-006-0008",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2020-2024",
+                "price": 204879
+            },
+            {
+                "supplier_part_id": "SUP-006-0009",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2013-2020",
+                "price": 144667
+            },
+            {
+                "supplier_part_id": "SUP-006-0010",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2020-2024",
+                "price": 114378
+            },
+            {
+                "supplier_part_id": "SUP-006-0011",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2006-2012",
+                "price": 175832
+            },
+            {
+                "supplier_part_id": "SUP-006-0012",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2000-2005",
+                "price": 196078
+            },
+            {
+                "supplier_part_id": "SUP-006-0013",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "corsa",
+                "year_range": "2020-2024",
+                "price": 190736
+            },
+            {
+                "supplier_part_id": "SUP-006-0014",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2006-2012",
+                "price": 85847
+            },
+            {
+                "supplier_part_id": "SUP-006-0015",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2006-2012",
+                "price": 145685
+            },
+            {
+                "supplier_part_id": "SUP-006-0016",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2013-2020",
+                "price": 136976
+            },
+            {
+                "supplier_part_id": "SUP-006-0017",
+                "part_name": "filtro de aire",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2020-2024",
+                "price": 146988
+            },
+            {
+                "supplier_part_id": "SUP-006-0018",
+                "part_name": "filtro de combustible",
+                "category": "filtros",
+                "brand": "mann",
+                "vehicle_make": "volkswagen",
+                "vehicle_model": "amarok",
+                "year_range": "2018-2023",
+                "price": 38200
+            },
+            {
+                "supplier_part_id": "SUP-006-0019",
+                "part_name": "filtro de habitaculo",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2020-2024",
+                "price": 21500
+            }
+        ]
+    },
+    {
+        "supplier_id": "SUP-007",
+        "name": "Guillermo Simone Repuestos",
+        "contact_email": "repuestos@simone.com.ar",
+        "priority": 1,
+        "catalog": [
+            {
+                "supplier_part_id": "SUP-007-0001",
+                "part_name": "bobina de encendido",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2020-2024",
+                "price": 84860
+            },
+            {
+                "supplier_part_id": "SUP-007-0002",
+                "part_name": "alternador",
+                "category": "electrico",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 151204
+            },
+            {
+                "supplier_part_id": "SUP-007-0003",
+                "part_name": "correa de distribucion",
+                "category": "motor",
+                "brand": "dayco",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 36450
+            },
+            {
+                "supplier_part_id": "SUP-007-0004",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 244672
+            },
+            {
+                "supplier_part_id": "SUP-007-0005",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 50344
+            },
+            {
+                "supplier_part_id": "SUP-007-0006",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2006-2012",
+                "price": 110840
+            },
+            {
+                "supplier_part_id": "SUP-007-0007",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "kyb",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2013-2020",
+                "price": 245555
+            },
+            {
+                "supplier_part_id": "SUP-007-0008",
+                "part_name": "alternador",
+                "category": "electrico",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2006-2012",
+                "price": 93783
+            },
+            {
+                "supplier_part_id": "SUP-007-0009",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "mahle",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2020-2024",
+                "price": 114378
+            },
+            {
+                "supplier_part_id": "SUP-007-0010",
+                "part_name": "filtro de aceite",
+                "category": "filtros",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2006-2012",
+                "price": 175832
+            },
+            {
+                "supplier_part_id": "SUP-007-0011",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "denso",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 88929
+            },
+            {
+                "supplier_part_id": "SUP-007-0012",
+                "part_name": "alternador",
+                "category": "electrico",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 144197
+            },
+            {
+                "supplier_part_id": "SUP-007-0013",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2006-2012",
+                "price": 56307
+            },
+            {
+                "supplier_part_id": "SUP-007-0014",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "trw",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2020-2024",
+                "price": 243837
+            },
+            {
+                "supplier_part_id": "SUP-007-0015",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "monroe",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2013-2020",
+                "price": 75030
+            },
+            {
+                "supplier_part_id": "SUP-007-0016",
+                "part_name": "bateria 12v",
+                "category": "bateria",
+                "brand": "hella",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 176204
+            },
+            {
+                "supplier_part_id": "SUP-007-0017",
+                "part_name": "bujia",
+                "category": "encendido",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2020-2024",
+                "price": 37754
+            },
+            {
+                "supplier_part_id": "SUP-007-0018",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "kyb",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 17244
+            },
+            {
+                "supplier_part_id": "SUP-007-0019",
+                "part_name": "alternador",
+                "category": "electrico",
+                "brand": "valeo",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 194220
+            },
+            {
+                "supplier_part_id": "SUP-007-0020",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 147481
+            },
+            {
+                "supplier_part_id": "SUP-007-0021",
+                "part_name": "radiador",
+                "category": "refrigeracion",
+                "brand": "termal",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2013-2020",
+                "price": 165402
+            },
+            {
+                "supplier_part_id": "SUP-007-0022",
+                "part_name": "sensor cigueñal",
+                "category": "motor",
+                "brand": "bosch",
+                "vehicle_make": "ford",
+                "vehicle_model": "ranger",
+                "year_range": "2015-2020",
+                "price": 65400
+            },
+            {
+                "supplier_part_id": "SUP-007-0023",
+                "part_name": "sensor parqueo",
+                "category": "electricidad",
+                "brand": "hella",
+                "vehicle_make": "ford",
+                "vehicle_model": "territory",
+                "year_range": "2022-2024",
+                "price": 78500
+            }
+        ]
+    },
+    {
+        "supplier_id": "SUP-008",
+        "name": "Kicker Parts SRL",
+        "contact_email": "pedidos_clientes@kickerpartos.com",
+        "priority": 2,
+        "catalog": [
+            {
+                "supplier_part_id": "SUP-008-0001",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "brembo",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2020-2024",
+                "price": 190180
+            },
+            {
+                "supplier_part_id": "SUP-008-0002",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2006-2012",
+                "price": 110840
+            },
+            {
+                "supplier_part_id": "SUP-008-0003",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "monroe",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2013-2020",
+                "price": 120962
+            },
+            {
+                "supplier_part_id": "SUP-008-0004",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "monroe",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2013-2020",
+                "price": 150231
+            },
+            {
+                "supplier_part_id": "SUP-008-0005",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "kyb",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2020-2024",
+                "price": 30172
+            },
+            {
+                "supplier_part_id": "SUP-008-0006",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "kyb",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2013-2020",
+                "price": 245555
+            },
+            {
+                "supplier_part_id": "SUP-008-0007",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "brembo",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "cruze",
+                "year_range": "2006-2012",
+                "price": 115248
+            },
+            {
+                "supplier_part_id": "SUP-008-0008",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "brembo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "etios",
+                "year_range": "2006-2012",
+                "price": 123694
+            },
+            {
+                "supplier_part_id": "SUP-008-0009",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "corsa",
+                "year_range": "2020-2024",
+                "price": 199914
+            },
+            {
+                "supplier_part_id": "SUP-008-0010",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2006-2012",
+                "price": 56307
+            },
+            {
+                "supplier_part_id": "SUP-008-0011",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "trw",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2020-2024",
+                "price": 243837
+            },
+            {
+                "supplier_part_id": "SUP-008-0012",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "sachs",
+                "vehicle_make": "renault",
+                "vehicle_model": "clio",
+                "year_range": "2020-2024",
+                "price": 28865
+            },
+            {
+                "supplier_part_id": "SUP-008-0013",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "kyb",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2000-2005",
+                "price": 57431
+            },
+            {
+                "supplier_part_id": "SUP-008-0014",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "sachs",
+                "vehicle_make": "fiat",
+                "vehicle_model": "uno",
+                "year_range": "2013-2020",
+                "price": 22344
+            },
+            {
+                "supplier_part_id": "SUP-008-0015",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "sachs",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2000-2005",
+                "price": 91018
+            },
+            {
+                "supplier_part_id": "SUP-008-0016",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "trw",
+                "vehicle_make": "toyota",
+                "vehicle_model": "corolla",
+                "year_range": "2006-2012",
+                "price": 57096
+            },
+            {
+                "supplier_part_id": "SUP-008-0017",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2006-2012",
+                "price": 215404
+            },
+            {
+                "supplier_part_id": "SUP-008-0018",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "monroe",
+                "vehicle_make": "ford",
+                "vehicle_model": "focus",
+                "year_range": "2013-2020",
+                "price": 75030
+            },
+            {
+                "supplier_part_id": "SUP-008-0019",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2000-2005",
+                "price": 56204
+            },
+            {
+                "supplier_part_id": "SUP-008-0020",
+                "part_name": "amortiguador delantero",
+                "category": "suspension",
+                "brand": "kyb",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2013-2020",
+                "price": 17244
+            },
+            {
+                "supplier_part_id": "SUP-008-0021",
+                "part_name": "pastillas de freno",
+                "category": "frenos",
+                "brand": "ferodo",
+                "vehicle_make": "ford",
+                "vehicle_model": "fiesta",
+                "year_range": "2000-2005",
+                "price": 147481
+            },
+            {
+                "supplier_part_id": "SUP-008-0022",
+                "part_name": "kit embrague",
+                "category": "frenos",
+                "brand": "luk",
+                "vehicle_make": "renault",
+                "vehicle_model": "kangoo",
+                "year_range": "2016-2021",
+                "price": 187600
+            },
+            {
+                "supplier_part_id": "SUP-008-0023",
+                "part_name": "disco freno",
+                "category": "frenos",
+                "brand": "brembo",
+                "vehicle_make": "audi",
+                "vehicle_model": "a3",
+                "year_range": "2019-2023",
+                "price": 132400
+            },
+            {
+                "supplier_part_id": "SUP-008-0024",
+                "part_name": "rotula suspension",
+                "category": "suspension",
+                "brand": "trw",
+                "vehicle_make": "toyota",
+                "vehicle_model": "hilux",
+                "year_range": "2018-2023",
+                "price": 45600
+            },
+            {
+                "supplier_part_id": "SUP-008-0025",
+                "part_name": "barra estabilizadora",
+                "category": "suspension",
+                "brand": "moog",
+                "vehicle_make": "chevrolet",
+                "vehicle_model": "tracker",
+                "year_range": "2020-2024",
+                "price": 67100
+            }
+        ]
+    }
+]
