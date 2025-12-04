@@ -1,5 +1,5 @@
 #embedding search:
-from config.embedding_service import EmbeddingService
+from services.embedding_service import EmbeddingService
 from config.settings import EMBEDDING_MODEL
 from config.mongodb import client
 import numpy as np

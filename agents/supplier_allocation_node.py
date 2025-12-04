@@ -1,6 +1,6 @@
 from typing import List, Dict, Any
 from agents.suppliers.supplier_search import search_suppliers_for_item
-from config.embedding_service import EmbeddingService
+from services.embedding_service import EmbeddingService
 
 
 def supplier_allocation_node(state: Dict[str, Any]) -> Dict[str, Any]:

@@ -1,7 +1,7 @@
 from typing import TypedDict, List, Dict, Any
 import numpy as np
 
-from config.embedding_service import EmbeddingService
+from services.embedding_service import EmbeddingService
 from config.mongodb import client
 from config.settings import DB_NAME, PARTS_COLLECTION_NAME, EMBEDDING_MODEL
 from agents.normalization import NormalizedItem

@@ -1,17 +1,17 @@
 
-import json
 from fastapi import FastAPI
 from pydantic import BaseModel
 from config.mongodb import client
 from fastapi import HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from dotenv import load_dotenv
+from routers.order_drafts_router import router as order_drafts_router
 
 from config.mongodb import test_connection
 # from parts.query_parts import get_parts
 from agents.order_graph import run_order_flow
 
 app = FastAPI()
+app.include_router(order_drafts_router)
 
 origins = [
 "http://localhost:5174",    
@@ -24,6 +24,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 
 @app.get("/health")

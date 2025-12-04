@@ -10,6 +10,7 @@ from agents.internal.catalog_search import search_for_normalized_item, SearchRes
 from agents.internal.internal_decision import internal_decision_node
 from agents.supplier_allocation_node import supplier_allocation_node
 from agents.router.router_decision import flow_router_node
+from agents.order_draft_builder import build_order_draft_node
 
 
 # =========================================================
@@ -27,6 +28,7 @@ class OrderFlowState(TypedDict, total=False):
     router_decisions: List[str]
     router_result: str
     supplier_allocations: List[Dict[str, Any]]
+    order_draft: Dict[str, Any]
 
 
 # =========================================================
@@ -100,6 +102,7 @@ def build_order_graph():
     graph.add_node("internal_decision", internal_decision_wrapper)
     graph.add_node("flow_router", flow_router_node)  # type: ignore
     graph.add_node("supplier_allocation", supplier_allocation_node)  # type: ignore
+    graph.add_node("build_order_draft", build_order_draft_node)  # type: ignore
 
     graph.set_entry_point("parse_order")
     graph.add_edge("parse_order", "normalize")
@@ -119,7 +122,8 @@ def build_order_graph():
         }
     )
 
-    graph.add_edge("supplier_allocation", END)
+    graph.add_edge("supplier_allocation", "build_order_draft")
+    graph.add_edge("build_order_draft", END)
 
     return graph.compile()
 
@@ -135,15 +139,16 @@ def run_order_flow(raw_text: str) -> Dict[str, Any]:
     initial_state: OrderFlowState = {"raw_text": raw_text}
     final_state = order_graph.invoke(initial_state)
     final_output = build_final_response(final_state)
-    return final_output
-    # return {
-    #     "items_validos": final_state.get("items_validos", []),
-    #     "items_incompletos": final_state.get("items_incompletos", []),
-    #     "parsed_json_raw": final_state.get("parsed_json_raw"),
-    #     "normalized_items": final_state.get("normalized_items", []),
-    #     "search_results": final_state.get("search_results", []),
-    #     "allocations": final_state.get("allocations", []),
-    #     "supplier_allocations": final_state.get("supplier_allocations", []),
-    #     "router_decisions": final_state.get("router_decisions", []),
-    # }
+    # return final_output
+# Esto para debuggear el estado final completo
+    return {
+        "items_validos": final_state.get("items_validos", []),
+        "items_incompletos": final_state.get("items_incompletos", []),
+        "parsed_json_raw": final_state.get("parsed_json_raw"),
+        "normalized_items": final_state.get("normalized_items", []),
+        "search_results": final_state.get("search_results", []),
+        "allocations": final_state.get("allocations", []),
+        "supplier_allocations": final_state.get("supplier_allocations", []),
+        "router_decisions": final_state.get("router_decisions", []),
+    }
 

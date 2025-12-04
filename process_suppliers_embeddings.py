@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-from config.embedding_service import EmbeddingService
+from services.embedding_service import EmbeddingService
 from config.settings import DB_NAME, SUPPLIERS_COLLECTION_NAME
 from config.mongodb import client
 

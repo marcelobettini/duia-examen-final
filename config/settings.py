@@ -7,6 +7,10 @@ DB_NAME = "spare_parts_db"
 PARTS_COLLECTION_NAME = "parts"
 SUPPLIERS_COLLECTION_NAME = "suppliers"
 VECTOR_SEARCH_INDEX_NAME = "vector_index"
+ORDER_DRAFTS_COLLECTION_NAME = "order_drafts"
+INTERNAL_ORDERS_COLLECTION_NAME = "internal_orders"
+SUPPLIER_ORDERS_COLLECTION_NAME = "supplier_orders"
+
 
 # Configuración de embeddings
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
