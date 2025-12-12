@@ -1,5 +1,5 @@
 
-from fastapi import FastAPI
+from fastapi import FastAPI 
 from pydantic import BaseModel
 from config.mongodb import client
 from fastapi import HTTPException
@@ -38,28 +38,7 @@ class PartsRequest(BaseModel):
     text: str
 
 
-@app.post("/parts")
+@app.post("/test")
 def parts_endpoint(request: PartsRequest):
     result = run_order_flow(request.text)
     return result
-
-
-# def parts_endpoint(request: PartsRequest):
-#     # 1) Tomamos el texto
-#     raw_text = request.text
-
-#     # 2) Llamamos al primer agente (LangGraph)
-#     parsed_json_str = run_order_parser(raw_text)
-
-#     # 3) Convertimos a dict para devolverlo como JSON
-#     try:
-#         parsed_dict = json.loads(parsed_json_str)
-#     except json.JSONDecodeError:
-#         # Manejo básico de error en caso de que el modelo no devuelva JSON válido
-#         return {
-#             "error": "El modelo no devolvió un JSON válido.",
-#             "raw_response": parsed_json_str,
-#         }
-
-#     return parsed_dict
-

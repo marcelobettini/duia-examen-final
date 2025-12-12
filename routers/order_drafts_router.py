@@ -6,11 +6,13 @@ from typing import Optional
 
 from agents.internal.helpers.pricing import get_price
 from config.settings import DB_NAME
-from models.order_draft_model import OrderDraftResponse
 from services.order_drafts_service import (
     create_order_draft_from_text,
     approve_order_draft,
 )
+from services.internal_orders_service import get_internal_order
+from services.supplier_orders_service import get_supplier_order
+
 
 router = APIRouter(prefix="/orders", tags=["orders"])
 db = client[DB_NAME]
@@ -32,7 +34,7 @@ def create_draft(body: CreateDraftRequest):
     return draft
 
 
-@router.get("/draft/{draft_id}", response_model=OrderDraftResponse)
+@router.get("/draft/{draft_id}")
 def get_order_draft(draft_id: str):
     doc = col_order_drafts.find_one({"_id": ObjectId(draft_id)}) # type: ignore
     if not doc:
@@ -86,22 +88,19 @@ def get_order_draft(draft_id: str):
     }
 
 @router.get("/internal/{internal_order_id}")
-def get_internal_order(internal_order_id: str):
-    doc = col_internal_orders.find_one({"_id": ObjectId(internal_order_id)})
+def get_internal_order_endpoint(internal_order_id: str):
+    doc = get_internal_order(internal_order_id)
     if not doc:
-        raise HTTPException(404)
-    doc["internal_order_id"] = str(doc["_id"])
+        raise HTTPException(404, "Internal order not found")
     return doc
 
 
 @router.get("/supplier/{supplier_order_id}")
-def get_supplier_order(supplier_order_id: str):
-    doc = col_supplier_orders.find_one({"_id": ObjectId(supplier_order_id)})
+def get_supplier_order_endpoint(supplier_order_id: str):
+    doc = get_supplier_order(supplier_order_id)
     if not doc:
-        raise HTTPException(404)
-    doc["supplier_order_id"] = str(doc["_id"])
+        raise HTTPException(404, "Supplier order not found")
     return doc
-
 
 @router.post("/draft/{draft_id}/approve")
 def approve_draft(draft_id: str, body: ApproveDraftRequest):
