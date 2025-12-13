@@ -2,9 +2,9 @@
 ## Trabajo Final
 ### Integrantes
 
-Bettini Marcelo
-Passamonte Matías
-Rosbaco Nicolás
+1. Bettini Marcelo
+2. Passamonte Matías
+3. Rosbaco Nicolás
 
 
 
