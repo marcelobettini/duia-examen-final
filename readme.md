@@ -18,7 +18,9 @@ Instalación y Ejecución
    
    ```
    pip install -r requirements.txt
-   uvicorn main:app --reload 
+   git switch dev2-order-draft
+   uvicorn main:app --reload
+
 
    ```
 
